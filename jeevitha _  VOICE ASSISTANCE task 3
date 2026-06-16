@@ -1,0 +1,30 @@
+import datetime
+import webbrowser
+
+print("Hello! I am your Voice Assistant")
+
+while True:
+
+    command = input("Type command: ").lower()
+
+    if command == "hello":
+        print("Assistant: Hello, how are you?")
+
+    elif command == "time":
+        current_time = datetime.datetime.now()
+        print("Assistant:", current_time.strftime("%I:%M %p"))
+
+    elif command == "date":
+        today = datetime.datetime.now()
+        print("Assistant:", today.strftime("%d %B %Y"))
+
+    elif command == "open google":
+        webbrowser.open("https://www.google.com")
+        print("Assistant: Opening Google")
+
+    elif command == "exit":
+        print("Assistant: Goodbye")
+        break
+
+    else:
+        print("Assistant: Command not found")
